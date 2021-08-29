@@ -40,13 +40,13 @@ Dependencies</h2></font></p>
 <table cellpadding="7" cellspacing="0">
 	<tr valign="top">
 		<td width="160" bgcolor="#b3b3b3" style="background: #b3b3b3" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h4><u>Name</u></h4></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Name</u></b></font></font></p>
 		</td>
 		<td width="218" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Description</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Description</u></b></font></font></p>
 		</td>
 		<td width="351" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Details</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Details</u></b></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -205,14 +205,14 @@ WowTable. </font>
 <table width="800" cellpadding="7" cellspacing="0">
        <tr valign="top">
 		<td width="119" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Name</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Name</u></b></font></font></p>
 		</td>
 		<td width="404" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Description</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Description</u></b></font></font></p>
 		</td>
 		<td width="180" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Property
-			Type</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Property
+			Type</u></b></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -277,14 +277,14 @@ accessible as data properties after table initialization. </font>
 <table cellpadding="7" cellspacing="0">
 	<tr valign="top">
 		<td width="132" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Name</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Name</u></b></font></font></p>
 		</td>
 		<td width="395" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Description</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Description</u></b></font></font></p>
 		</td>
 		<td width="160" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Data
-			Type</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Data
+			Type</u></b></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -738,14 +738,14 @@ grid).</font></p>
 
 	<tr valign="top">
 		<td width="123" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Name</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Name</u></b></font></font></p>
 		</td>
 		<td width="370" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Description</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Description</u></b></font></font></p>
 		</td>
 		<td width="200" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Input/Return
-			Values</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Input/Return
+			Values</u></b></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -997,14 +997,14 @@ Properties</u></h3></font></p>
 
 	<tr valign="top">
 		<td width="138" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Name</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Name</u></b></font></font></p>
 		</td>
 		<td width="359" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Description</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Description</u></b></font></font></p>
 		</td>
 		<td width="160" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Data
-			Type</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Data
+			Type</u></b></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -1087,14 +1087,14 @@ components (e.g. @some-event =&rdquo;someFunction&rdquo;).</font></p>
 
 	<tr valign="top">
 		<td width="123" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Name</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Name</u></b></font></font></p>
 		</td>
 		<td width="370" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Description</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Description</u></b></font></font></p>
 		</td>
 		<td width="160" bgcolor="#d9d9d9" style="background: #d9d9d9" style="border: 1px solid #000000; padding: 0in 0.08in"><p align="left" style="orphans: 2; widows: 2">
-			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><h3><u>Data
-			Sent</u></h3></font></font></p>
+			<font face="Calibri, serif"><font size="2" style="font-size: 10pt"><b><u>Data
+			Sent</u></b></font></font></p>
 		</td>
 	</tr>
 	<tr valign="top">
@@ -1212,9 +1212,6 @@ error message should be communicated back to the user, a status code
 of </font><font size="2" style="font-size: 10pt"><b>555</b></font><font size="2" style="font-size: 10pt">
 should be returned along with the message as a string (HTML
 formatting of the string is supported).</font></p>
-<p style="line-height: 108%; margin-bottom: 0in"><br/>
-
-</p>
 <p style="line-height: 108%; margin-bottom: 0in"><br/>
 
 </p>
