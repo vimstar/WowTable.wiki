@@ -81,8 +81,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>WowTable Dependencies</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>WowTable Dependencies</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
@@ -289,8 +289,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>WowTable Properties</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>WowTable Properties</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
@@ -374,8 +374,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>WowTable Options</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>WowTable Options</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
@@ -1349,8 +1349,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>WowTable Data Validation</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>WowTable Data Validation</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
@@ -1379,8 +1379,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>WowTable Functions and Data Properties</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>WowTable Functions and Data Properties</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
@@ -1396,8 +1396,8 @@ full access to the Tabulator table).</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:10.0pt;
-line-height:107%'>Functions</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h3><b><u><span style='font-size:10.0pt;
+line-height:107%'>Functions</span></u></b></h3></p>
 
 <table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none'>
@@ -1688,8 +1688,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:10.0pt;
-line-height:107%'>Data Properties</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h3><b><u><span style='font-size:10.0pt;
+line-height:107%'>Data Properties</span></u></b></h3></p>
 
 <table class=MsoTableGrid border=1 cellspacing=0 cellpadding=0
  style='border-collapse:collapse;border:none'>
@@ -1797,8 +1797,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>WowTable Events</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>WowTable Events</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
@@ -1911,8 +1911,8 @@ line-height:107%'>&nbsp;</span></p>
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><u><span style='font-size:14.0pt;
-line-height:107%'>Notes on API Design</span></u></b></p>
+<p class=MsoNormal style='margin-bottom:0in'><h2><b><u><span style='font-size:14.0pt;
+line-height:107%'>Notes on API Design</span></u></b></h2></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
