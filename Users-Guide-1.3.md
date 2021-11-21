@@ -1,3 +1,9 @@
+<html>
+
+<body lang=EN-US link="#0563C1" vlink="#954F72" style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
 <p class=MsoNormal style='margin-bottom:0in'><b><span style='font-size:20.0pt;
 line-height:107%'>WowTable Users Guide  </span></b><b><span style='font-size:
 10.0pt;line-height:107%'>v.1.3  (11/21/2021)</span></b></p>
@@ -1991,3 +1997,8 @@ along with the message as a string (HTML formatting of the string is
 supported). At the moment the table is only designed to allow the deletion of
 one item at a time. </span></p>
 
+</div>
+
+</body>
+
+</html>
