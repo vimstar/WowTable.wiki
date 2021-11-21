@@ -4,9 +4,9 @@
 
 <div class=WordSection1>
 
-<p class=MsoNormal style='margin-bottom:0in'><b><span style='font-size:20.0pt;
+<p class=MsoNormal style='margin-bottom:0in'><h1><b><span style='font-size:20.0pt;
 line-height:107%'>WowTable Users Guide  </span></b><b><span style='font-size:
-10.0pt;line-height:107%'>v.1.3  (11/21/2021)</span></b></p>
+10.0pt;line-height:107%'>v.1.3</span></b></h1></p>
 
 <p class=MsoNormal style='margin-bottom:0in'><span style='font-size:10.0pt;
 line-height:107%'>&nbsp;</span></p>
